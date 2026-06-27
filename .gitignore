@@ -1,13 +1,10 @@
 # Virtual Environment
 venv/
 env/
-.env/
 
 # Python
 __pycache__/
 *.py[cod]
-*$py.class
-*.so
 
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
@@ -19,9 +16,6 @@ __pycache__/
 # OS
 .DS_Store
 Thumbs.db
-
-# Large model files
-*.h5
 
 # Gemini
 .agents/
