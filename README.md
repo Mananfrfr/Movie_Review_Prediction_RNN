@@ -205,8 +205,8 @@ Learning Streamlit for ML model deployment:
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/Mananfrfr/Gen-AI.git
-cd Gen-AI
+git clone https://github.com/Mananfrfr/Movie_Review_Prediction_RNN.git
+cd Movie_Review_Prediction_RNN
 ```
 
 ### 2. Create a Virtual Environment
